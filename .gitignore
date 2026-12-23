@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Secrets: keep these out of git
+.env
+
+# Bot state and local data
+*_state.json
+*_state_*.json
+weather_backtest_cache/
+weather_backtest_results.json
+weather_speed_test_results.json
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
